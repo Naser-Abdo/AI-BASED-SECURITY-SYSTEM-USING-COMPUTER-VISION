@@ -1,0 +1,8 @@
+opencv-python-headless
+numpy<2.3
+requests
+dlib
+face_recognition_models
+face_recognition
+ultralytics   # only needed for PPE and pose (fall) detection
+# picamera2 comes from apt (python3-picamera2); venv uses --system-site-packages

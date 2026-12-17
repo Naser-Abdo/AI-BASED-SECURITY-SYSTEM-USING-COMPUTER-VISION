@@ -1,0 +1,45 @@
+# --- Secrets ---------------------------------------------------------------
+.env
+*.key
+*.pem
+
+# --- Python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+venv/
+train_venv/
+.venv/
+
+# --- Personal / biometric data (never commit) -------------------------------
+# enrolled face photos
+/known_faces/
+# alert snapshots of people
+/captures/
+# attendance + event logs with names
+/logs/
+models/encodings.pkl
+*.pkl
+
+# --- Large files / build outputs --------------------------------------------
+# training dataset (download separately)
+/datasets/
+# YOLO run outputs; key plots are kept in docs/training
+/training/
+models/*.pt
+*.pt
+
+# --- Documents ---------------------------------------------------------------
+*.pdf
+*.pptx
+*.docx
+
+# --- Scratch files -----------------------------------------------------------
+/main.py
+/test_11.py
+
+# --- Editors / OS ------------------------------------------------------------
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
